@@ -1,0 +1,6 @@
+# Never commit your real configuration - it contains environment-specific
+# AWS resource IDs, ASG names, and internal paths.
+config.env
+
+# Local backups created by env-lifecycle.sh
+/tmp/env_backups_*
